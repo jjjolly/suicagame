@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>スイカゲーム</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🍉 スイカゲーム 🍉</h1>
+
+        <div class="game-info">
+            <div class="score-board">
+                <span class="label">スコア:</span>
+                <span id="score">0</span>
+            </div>
+            <div class="next-fruit">
+                <span class="label">次の果物:</span>
+                <div id="nextFruit" class="fruit-preview"></div>
+            </div>
+        </div>
+
+        <div class="game-container">
+            <canvas id="gameCanvas"></canvas>
+            <div id="gameOver" class="game-over hidden">
+                <h2>ゲームオーバー！</h2>
+                <p>スコア: <span id="finalScore">0</span></p>
+                <button id="restartBtn">もう一度プレイ</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <p>クリックして果物を落とす</p>
+            <button id="startBtn">ゲーム開始</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
